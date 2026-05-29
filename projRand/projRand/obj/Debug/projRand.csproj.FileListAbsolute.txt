@@ -1,0 +1,8 @@
+C:\Users\aluno\source\repos\projRand\projRand\bin\Debug\projRand.exe.config
+C:\Users\aluno\source\repos\projRand\projRand\bin\Debug\projRand.exe
+C:\Users\aluno\source\repos\projRand\projRand\bin\Debug\projRand.pdb
+C:\Users\aluno\source\repos\projRand\projRand\obj\Debug\projRand.csproj.AssemblyReference.cache
+C:\Users\aluno\source\repos\projRand\projRand\obj\Debug\projRand.csproj.CoreCompileInputs.cache
+C:\Users\aluno\source\repos\projRand\projRand\obj\Debug\projRand.exe
+C:\Users\aluno\source\repos\projRand\projRand\obj\Debug\projRand.pdb
+C:\Users\aluno\source\repos\projRand\projRand\obj\Debug\projRand.exe.config

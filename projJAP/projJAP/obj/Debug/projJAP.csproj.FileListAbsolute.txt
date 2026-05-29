@@ -1,0 +1,8 @@
+C:\Users\aluno\source\repos\projJAP\projJAP\bin\Debug\projJAP.exe.config
+C:\Users\aluno\source\repos\projJAP\projJAP\bin\Debug\projJAP.exe
+C:\Users\aluno\source\repos\projJAP\projJAP\bin\Debug\projJAP.pdb
+C:\Users\aluno\source\repos\projJAP\projJAP\obj\Debug\projJAP.csproj.AssemblyReference.cache
+C:\Users\aluno\source\repos\projJAP\projJAP\obj\Debug\projJAP.csproj.CoreCompileInputs.cache
+C:\Users\aluno\source\repos\projJAP\projJAP\obj\Debug\projJAP.exe
+C:\Users\aluno\source\repos\projJAP\projJAP\obj\Debug\projJAP.pdb
+C:\Users\aluno\source\repos\projJAP\projJAP\obj\Debug\projJAP.exe.config
